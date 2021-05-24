@@ -3,3 +3,6 @@ yuni-chanz-react is a library for supporting OOP designs and practices on React 
 
 ## Example project
 https://github.com/jerryrox/yuni-chanz-react-demo/tree/develop
+
+## Other concepts to know
+https://github.com/jerryrox/bindable-bloc
